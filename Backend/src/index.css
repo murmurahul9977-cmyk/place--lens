@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Manrope', system-ui, sans-serif;
+    background-color: #0A0F1C;
+    color: #FFFFFF;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.bg-topo {
+    background-image:
+        radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.08), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(245, 158, 11, 0.06), transparent 40%);
+    background-color: #0A0F1C;
+}
